@@ -1,0 +1,15 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: geolocation=(), microphone=(), camera=()
+  Content-Security-Policy: default-src 'self'; style-src 'self' 'unsafe-inline' https://cdn.salla.sa; font-src 'self' https://cdn.salla.sa data:; img-src 'self' data: https://images.unsplash.com https://images.unsplash.com.cn https://plus.unsplash.com https://loremflickr.com https://picsum.photos; connect-src 'self'; script-src 'self' 'unsafe-inline'; base-uri 'self'; form-action 'self';
+
+/styles.css
+  Cache-Control: public, max-age=3600
+
+/*.html
+  Cache-Control: public, max-age=300
+
+/index.html
+  Cache-Control: public, max-age=300

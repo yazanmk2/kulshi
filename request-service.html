@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>كلشي | إنشاء طلب خدمة</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="top-strip">
+        <div class="page-shell top-strip-inner">
+          <span>أرسل طلبًا واضحًا واحصل على مقدم الخدمة المناسب والموعد المناسب</span>
+          <div class="top-strip-links">
+            <span>نماذج ذكية</span>
+            <span>مقارنة عروض</span>
+            <span>ربط بالمنتجات</span>
+          </div>
+        </div>
+      </div>
+      <div class="page-shell nav">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>كلشي</span>
+        </a>
+        <nav class="nav-links" aria-label="التنقل الرئيسي">
+          <a href="index.html">الرئيسية</a>
+          <a class="active" href="services.html">الخدمات</a>
+          <a href="marketplace.html">المتجر</a>
+          <a href="offers.html">العروض</a>
+          <a href="orders.html">طلباتي</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <section class="subhero compact">
+        <div class="crumbs">
+          <span>الخدمات</span>
+          <span>تركيب إنارة</span>
+          <span>إنشاء الطلب</span>
+        </div>
+        <span class="eyebrow">طلب جديد</span>
+        <h1>أنشئ طلبك بالتفاصيل التي يحتاجها الفني للتنفيذ السريع.</h1>
+      </section>
+
+      <section class="content-grid sidebar">
+        <div class="content-stack">
+          <article class="detail-card">
+            <h2>تفاصيل العمل</h2>
+            <form class="form-shell">
+              <div class="field-grid">
+                <div class="field">
+                  <label for="request-category">الفئة</label>
+                  <select id="request-category">
+                    <option>تركيب إنارة داخلية</option>
+                    <option>صيانة كهربائية</option>
+                    <option>تركيب ثريا</option>
+                    <option>تبديل مفاتيح ومقابس</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="request-room">المساحة</label>
+                  <select id="request-room">
+                    <option>غرفة معيشة</option>
+                    <option>مطبخ</option>
+                    <option>غرفة نوم</option>
+                    <option>مكتب</option>
+                  </select>
+                </div>
+              </div>
+              <div class="field-grid">
+                <div class="field">
+                  <label for="request-time">الوقت المفضل</label>
+                  <input id="request-time" type="text" placeholder="اليوم من 6 إلى 8 مساءً" />
+                </div>
+                <div class="field">
+                  <label for="request-urgency">درجة الاستعجال</label>
+                  <select id="request-urgency">
+                    <option>اليوم</option>
+                    <option>غدًا</option>
+                    <option>هذا الأسبوع</option>
+                    <option>مرن</option>
+                  </select>
+                </div>
+              </div>
+              <div class="field">
+                <label for="request-address">العنوان</label>
+                <input id="request-address" type="text" placeholder="المدينة، الحي، المبنى، الشقة" />
+              </div>
+              <div class="field">
+                <label for="request-desc">وصف الطلب</label>
+                <textarea id="request-desc" placeholder="أحتاج تركيب 6 سبوت لايت وثريا واحدة في غرفة المعيشة مع تبديل مفتاح رئيسي."></textarea>
+              </div>
+            </form>
+          </article>
+
+          <article class="detail-card">
+            <h2>المنتجات المرتبطة</h2>
+            <div class="tab-strip">
+              <span class="tab active">أحتاج شراء المنتجات من التطبيق</span>
+              <span class="tab">المنتجات متوفرة لدي</span>
+            </div>
+            <div class="mini-grid">
+              <div class="stat-box">
+                <strong>سبوت لايت ليد</strong>
+                <span>اقتراح تلقائي من المتاجر الكهربائية</span>
+              </div>
+              <div class="stat-box">
+                <strong>مفتاح مزدوج</strong>
+                <span>مناسب للغرف متعددة مناطق الإضاءة</span>
+              </div>
+            </div>
+            <div class="button-row">
+              <a class="button secondary" href="product-details.html">شاهد المنتجات</a>
+            </div>
+          </article>
+
+          <article class="detail-card">
+            <h2>مقدمو خدمة مقترحون</h2>
+            <div class="order-feed">
+              <div class="order-row">
+                <div class="order-row-head">
+                  <div>
+                    <h3>سمير للخدمات الكهربائية</h3>
+                    <p>متاح اليوم، تقييم 4.9، أعمال مشابهة كثيرة.</p>
+                  </div>
+                  <span class="status-pill success">زيارة 12$</span>
+                </div>
+              </div>
+              <div class="order-row">
+                <div class="order-row-head">
+                  <div>
+                    <h3>برايت للتركيبات المنزلية</h3>
+                    <p>مناسب لطلبات الإنارة مع تنسيق التوصيل قبل التنفيذ.</p>
+                  </div>
+                  <span class="status-pill pending">زيارة 10$</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <aside class="content-stack">
+          <article class="summary-card sticky-card">
+            <h2>ملخص الطلب</h2>
+            <div class="data-points">
+              <div class="data-point">
+                <span>نوع الطلب</span>
+                <strong>خدمة + منتجات</strong>
+              </div>
+              <div class="data-point">
+                <span>رسوم الزيارة</span>
+                <strong>ابتداءً من 10$</strong>
+              </div>
+              <div class="data-point">
+                <span>زمن الوصول المتوقع</span>
+                <strong>نفس اليوم</strong>
+              </div>
+            </div>
+            <div class="button-row">
+              <a class="button" href="offers.html">إرسال وطلب عروض</a>
+            </div>
+            <p class="small">
+              عند الإرسال، سيصل الطلب إلى مزودي الخدمة القريبين، ويمكنك اختيار
+              العرض الأنسب أو الحجز المباشر إذا كان الفني متاحًا.
+            </p>
+          </article>
+        </aside>
+      </section>
+    </main>
+  </body>
+</html>

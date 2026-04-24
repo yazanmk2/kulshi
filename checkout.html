@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>كلشي | الدفع</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="top-strip">
+        <div class="page-shell top-strip-inner">
+          <span>اختر العنوان، طريقة الدفع، ونافذة التوصيل المناسبة لك</span>
+          <div class="top-strip-links">
+            <span>عناوين محفوظة</span>
+            <span>دفعات آمنة</span>
+            <span>تأكيد فوري</span>
+          </div>
+        </div>
+      </div>
+      <div class="page-shell nav">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>كلشي</span>
+        </a>
+        <nav class="nav-links" aria-label="التنقل الرئيسي">
+          <a href="cart.html">السلة</a>
+          <a class="active" href="checkout.html">الدفع</a>
+          <a href="payment.html">المدفوعات</a>
+          <a href="orders.html">الطلبات</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <section class="subhero compact">
+        <span class="eyebrow">إتمام الطلب</span>
+        <h1>أكمل بيانات التسليم والدفع لتأكيد الطلب.</h1>
+      </section>
+
+      <section class="content-grid sidebar">
+        <div class="content-stack">
+          <article class="detail-card">
+            <h2>عنوان التسليم</h2>
+            <form class="form-shell">
+              <div class="field-grid">
+                <div class="field">
+                  <label for="full-name">الاسم الكامل</label>
+                  <input id="full-name" type="text" placeholder="الاسم الكامل" />
+                </div>
+                <div class="field">
+                  <label for="phone">رقم الجوال</label>
+                  <input id="phone" type="text" placeholder="05xxxxxxxx" />
+                </div>
+              </div>
+              <div class="field-grid">
+                <div class="field">
+                  <label for="city-checkout">المدينة</label>
+                  <input id="city-checkout" type="text" placeholder="المدينة" />
+                </div>
+                <div class="field">
+                  <label for="area-checkout">الحي</label>
+                  <input id="area-checkout" type="text" placeholder="الحي" />
+                </div>
+              </div>
+              <div class="field">
+                <label for="address-line">العنوان التفصيلي</label>
+                <textarea id="address-line" placeholder="الشارع، المبنى، الطابق، معلم قريب"></textarea>
+              </div>
+            </form>
+          </article>
+
+          <article class="detail-card">
+            <h2>طريقة الدفع</h2>
+            <div class="tab-strip">
+              <span class="tab active">الدفع عند الاستلام</span>
+              <span class="tab">بطاقة إلكترونية</span>
+              <span class="tab">محفظة</span>
+              <span class="tab">تحويل بنكي</span>
+            </div>
+          </article>
+
+          <article class="detail-card">
+            <h2>نافذة التوصيل</h2>
+            <div class="mini-grid">
+              <div class="stat-box">
+                <strong>اليوم</strong>
+                <span>من 6 إلى 9 مساءً</span>
+              </div>
+              <div class="stat-box">
+                <strong>غدًا</strong>
+                <span>من 1 إلى 4 عصرًا</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <aside class="content-stack">
+          <article class="summary-card sticky-card">
+            <h2>مراجعة نهائية</h2>
+            <div class="data-points">
+              <div class="data-point">
+                <span>المنتجات</span>
+                <strong>42$</strong>
+              </div>
+              <div class="data-point">
+                <span>التوصيل</span>
+                <strong>5$</strong>
+              </div>
+              <div class="data-point">
+                <span>الإجمالي</span>
+                <strong>47$</strong>
+              </div>
+            </div>
+            <div class="button-row">
+              <a class="button" href="orders.html">تأكيد الطلب</a>
+            </div>
+            <p class="small">
+              بعد التأكيد سيتم إرسال الطلب إلى المتجر، ثم إسناده إلى مندوب
+              التوصيل عند الجهوزية.
+            </p>
+          </article>
+        </aside>
+      </section>
+    </main>
+  </body>
+</html>

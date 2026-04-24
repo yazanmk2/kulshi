@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>كلشي | الشكاوى</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="top-strip">
+        <div class="page-shell top-strip-inner">
+          <span>إذا ظهرت مشكلة في الخدمة أو المنتج أو التوصيل، ارفع شكواك من هنا</span>
+          <div class="top-strip-links">
+            <span>أدلة</span>
+            <span>مراجعة إدارية</span>
+            <span>حلول واضحة</span>
+          </div>
+        </div>
+      </div>
+      <div class="page-shell nav">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>كلشي</span>
+        </a>
+        <nav class="nav-links" aria-label="التنقل الرئيسي">
+          <a href="orders.html">الطلبات</a>
+          <a href="chat.html">المحادثات</a>
+          <a class="active" href="complaints.html">الشكاوى</a>
+          <a href="reviews.html">التقييمات</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <section class="subhero compact">
+        <span class="eyebrow">مركز الشكاوى</span>
+        <h1>ارفع شكوى موثقة وتابع معالجتها حتى الإغلاق.</h1>
+      </section>
+
+      <section class="content-grid sidebar">
+        <article class="detail-card">
+          <h2>شكوى جديدة</h2>
+          <form class="form-shell">
+            <div class="field-grid">
+              <div class="field">
+                <label for="complaint-order">الطلب المرتبط</label>
+                <select id="complaint-order">
+                  <option>طلب خدمة - تركيب إنارة</option>
+                  <option>طلب منتجات - متجر النخبة الكهربائية</option>
+                  <option>طلب توصيل - منتجات الإضاءة</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="complaint-reason">سبب الشكوى</label>
+                <select id="complaint-reason">
+                  <option>تأخير في الوصول</option>
+                  <option>جودة العمل غير مرضية</option>
+                  <option>منتج خاطئ أو تالف</option>
+                  <option>اختلاف في السعر</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="complaint-details">تفاصيل المشكلة</label>
+              <textarea id="complaint-details" placeholder="اشرح المشكلة بالتفصيل، وما النتيجة التي تتوقعها من المعالجة."></textarea>
+            </div>
+            <div class="button-row">
+              <a class="button" href="complaints.html">إرسال الشكوى</a>
+            </div>
+          </form>
+        </article>
+
+        <aside class="content-stack">
+          <article class="summary-card sticky-card">
+            <h2>شكاوى مفتوحة</h2>
+            <div class="activity-feed">
+              <div class="support-note">شكوى #1042 - بانتظار رد مقدم الخدمة</div>
+              <div class="support-note">شكوى #1038 - قيد المراجعة الإدارية</div>
+            </div>
+          </article>
+        </aside>
+      </section>
+    </main>
+  </body>
+</html>

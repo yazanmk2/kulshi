@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>كلشي | التقييمات</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="top-strip">
+        <div class="page-shell top-strip-inner">
+          <span>قيّم مقدمي الخدمة والمتاجر ومندوبي التوصيل بعد إكمال التجربة</span>
+          <div class="top-strip-links">
+            <span>نجوم</span>
+            <span>مراجعات مكتوبة</span>
+            <span>صور</span>
+          </div>
+        </div>
+      </div>
+      <div class="page-shell nav">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>كلشي</span>
+        </a>
+        <nav class="nav-links" aria-label="التنقل الرئيسي">
+          <a href="orders.html">الطلبات</a>
+          <a href="provider-profile.html">مقدم الخدمة</a>
+          <a class="active" href="reviews.html">التقييمات</a>
+          <a href="complaints.html">الشكاوى</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <section class="subhero compact">
+        <span class="eyebrow">التقييمات والمراجعات</span>
+        <h1>شارك تجربتك وساعد العملاء القادمين على الاختيار.</h1>
+      </section>
+
+      <section class="content-grid equal">
+        <article class="detail-card">
+          <h2>قيّم آخر طلب مكتمل</h2>
+          <div class="rating-row">
+            <span class="rating-stars">★★★★★</span>
+            <span>اختر عدد النجوم المناسب للتجربة</span>
+          </div>
+          <form class="form-shell" style="margin-top: 18px;">
+            <div class="field">
+              <label for="review-target">الجهة</label>
+              <select id="review-target">
+                <option>مقدم الخدمة</option>
+                <option>المتجر</option>
+                <option>مندوب التوصيل</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="review-text">المراجعة</label>
+              <textarea id="review-text" placeholder="وصل الفني في الوقت المحدد وتم التنفيذ باحترافية..."></textarea>
+            </div>
+            <div class="button-row">
+              <a class="button" href="reviews.html">إرسال التقييم</a>
+            </div>
+          </form>
+        </article>
+        <article class="detail-card">
+          <h2>مراجعات حديثة</h2>
+          <div class="faq-item">
+            <h3>ممتاز جدًا</h3>
+            <p>تم توصيل المنتجات قبل موعد الفني، وكل شيء كان منظمًا داخل التطبيق.</p>
+          </div>
+          <div class="faq-item">
+            <h3>تجربة مريحة</h3>
+            <p>كان من السهل مقارنة العروض واختيار الأنسب من حيث السعر والوقت.</p>
+          </div>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>
